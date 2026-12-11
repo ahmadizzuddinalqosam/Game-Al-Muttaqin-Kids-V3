@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#08111D" />
+  <meta name="theme-color" content="#185B43" />
   <meta name="description" content="Al Muttaqin Kids V5 — Full 3D WebGL Super Game Hub (Three.js). Open World 3D Kampung + Sepeda Lipat, Hero Arena 3D MOBA, Endless Runner 3D, Match-3 3D, Satisgame 3D Pop-It & ASMR, Peta Bangun Kampung 3D, Sortir 3D, dan Studio 28 Huruf Hijaiyah." />
   <title>Al Muttaqin Kids V5.5 — Full 3D WebGL Super Hub</title>
   <link rel="manifest" href="manifest.webmanifest" />
@@ -751,264 +751,157 @@
   <meta name="twitter:title" content="Game Al Muttaqin Kids V3 — Full 3D WebGL Super Hub" />
   <meta name="twitter:description" content="Seri ke-3 Game Al Muttaqin Kids: Open World 3D Kampung, Hero Arena, dan Studio 28 Huruf Hijaiyah." />
 
-  <!-- SUPER PROMPT V2.0 RADICAL THEME (V3) -->
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <style id="am-radical-v3-theme">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style id="v3-core-art-direction">
 
-/* === UNIFIED ZERO-CONFLICT 4-GAME SWITCHER === */
-.am-sw-root { position: fixed; left: 14px; bottom: 14px; z-index: 9980; font-family: inherit; }
-.am-sw-pill {
-  display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px;
-  border-radius: 999px; cursor: pointer; font-weight: 800; font-size: 12.5px;
-  letter-spacing: .02em; transition: transform .18s cubic-bezier(.34,1.56,.64,1), box-shadow .18s ease;
-  -webkit-tap-highlight-color: transparent;
-}
-.am-sw-pill:hover { transform: translateY(-2px); }
-.am-sw-pill:active { transform: translateY(2px); }
-.am-sw-pill-ico { font-size: 15px; line-height: 1; }
-.am-sw-backdrop {
-  position: fixed; inset: 0; background: rgba(10, 14, 20, .52);
-  backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); z-index: 9981;
-}
-.am-sw-drawer {
-  position: fixed; left: 14px; bottom: 64px; width: min(360px, calc(100vw - 28px));
-  max-height: calc(100vh - 96px); overflow-y: auto; z-index: 9982;
-  border-radius: 22px; padding: 16px;
-  animation: amSwPop .22s cubic-bezier(.22,1,.36,1);
-}
-@keyframes amSwPop { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.am-sw-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.am-sw-kicker { font-size: 10px; font-weight: 800; letter-spacing: .14em; opacity: .72; text-transform: uppercase; }
-.am-sw-title { font-size: 16px; font-weight: 900; line-height: 1.2; margin-top: 2px; }
-.am-sw-close {
-  width: 32px; height: 32px; border-radius: 999px; border: none; cursor: pointer;
-  font-weight: 900; font-size: 14px; display: grid; place-items: center;
-}
-.am-sw-list { display: grid; gap: 8px; }
-.am-sw-item {
-  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
-  border-radius: 14px; text-decoration: none; transition: transform .15s ease, background .15s ease;
-}
-.am-sw-item:hover { transform: translateX(3px); }
-.am-sw-ico { font-size: 20px; width: 32px; text-align: center; flex-shrink: 0; }
-.am-sw-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.am-sw-meta strong { font-size: 13px; line-height: 1.25; }
-.am-sw-meta small { font-size: 11px; opacity: .76; margin-top: 1px; }
-.am-sw-now, .am-sw-go {
-  font-size: 10px; font-weight: 900; padding: 4px 8px; border-radius: 999px;
-  white-space: nowrap; letter-spacing: .04em;
-}
-.am-sw-foot {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding-top: 10px;
-}
-.am-sw-portal {
-  text-align: center; text-decoration: none; font-size: 11.5px; font-weight: 800;
-  padding: 8px 10px; border-radius: 11px; transition: transform .15s ease;
-}
-.am-sw-portal:hover { transform: translateY(-1px); }
-@media (max-width: 520px) {
-  .am-sw-root { left: 10px; bottom: 10px; }
-  .am-sw-pill { padding: 7px 11px; font-size: 11.5px; }
-}
-
-/* ============================================================================
-   GAME V3 RADICAL V3: KONSOL SAKU 3D NEO-RETRO BERPENDAR
-   DNA: Midnight Handheld 3D Console × Luminous Cyber-Mint × Arcade Gold
-   ============================================================================ */
+/* === V3 CORE OVERHAUL: MIDNIGHT HOLOGRAPHIC OBSERVATORY (3D SUPER HUB) === */
 :root {
-  --green: #00E5A0 !important;
-  --green-deep: #00B880 !important;
-  --green-mid: #10D49B !important;
-  --green-soft: rgba(0, 229, 160, 0.14) !important;
-  --cream: #08111D !important;
-  --cream-2: #0D192B !important;
-  --card: #101E33 !important;
-  --gold: #FFC83D !important;
-  --gold-sand: #F5B427 !important;
-  --gold-soft: rgba(255, 200, 61, 0.16) !important;
+  --green: #2EE59D !important;
+  --green-deep: #0B2D26 !important;
+  --green-mid: #10B981 !important;
+  --green-soft: rgba(46, 229, 157, 0.14) !important;
+  --cream: #070E1A !important;
+  --cream-2: #0D1829 !important;
+  --card: rgba(13, 24, 41, 0.88) !important;
+  --gold: #FBBF24 !important;
+  --gold-sand: #F59E0B !important;
+  --gold-soft: rgba(251, 191, 36, 0.15) !important;
   --sky: #38BDF8 !important;
-  --sky-soft: rgba(56, 189, 248, 0.14) !important;
-  --pink: #FB7185 !important;
-  --pink-soft: rgba(251, 113, 133, 0.14) !important;
+  --sky-soft: rgba(56, 189, 248, 0.15) !important;
+  --pink: #F472B6 !important;
+  --pink-soft: rgba(244, 114, 182, 0.15) !important;
   --purple: #A78BFA !important;
   --purple-soft: rgba(167, 139, 250, 0.16) !important;
-  --ink: #F0F6FC !important;
-  --muted: #9AB0C9 !important;
-  --border: rgba(148, 184, 224, 0.22) !important;
+  --coral: #FB7185 !important;
+  --ink: #F1F5F9 !important;
+  --muted: #94A3B8 !important;
+  --border: rgba(56, 189, 248, 0.24) !important;
 }
-
 body {
-  font-family: 'Plus Jakarta Sans', 'Nunito', sans-serif !important;
-  color: #F0F6FC !important;
-  background-color: #070F1B !important;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  background-color: #070E1A !important;
   background-image:
-    radial-gradient(rgba(0, 229, 160, 0.14) 1px, transparent 1px),
-    radial-gradient(circle at 14% 0%, rgba(0, 229, 160, 0.18), transparent 44%),
-    radial-gradient(circle at 86% 12%, rgba(99, 102, 241, 0.20), transparent 46%) !important;
-  background-size: 26px 26px, 100% 100%, 100% 100% !important;
+    radial-gradient(circle at 15% 10%, rgba(46, 229, 157, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 85% 18%, rgba(56, 189, 248, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 50% 85%, rgba(167, 139, 250, 0.12) 0%, transparent 48%),
+    linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px !important;
+  color: #F1F5F9 !important;
 }
-
-h1, h2, h3, .brand-title, .genre-badge, .q-tab {
-  font-family: 'Space Grotesk', sans-serif !important;
-  letter-spacing: -0.02em !important;
+h1, h2, h3, .brand-title, .sec-title, .game-tile-title, .btn, .q-tab {
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif !important;
+  letter-spacing: -0.02em;
 }
-
-#seedCount, #rankPill, .best-badge, .hud-glass {
-  font-family: 'Space Mono', monospace !important;
-}
-
-/* Matte-Obsidian Console Status Bezel */
 .topbar {
-  background: rgba(13, 25, 43, 0.90) !important;
+  background: rgba(9, 17, 30, 0.86) !important;
   backdrop-filter: blur(16px) !important;
-  -webkit-backdrop-filter: blur(16px) !important;
-  border: 1.5px solid rgba(0, 229, 160, 0.32) !important;
+  border: 1px solid rgba(56, 189, 248, 0.30) !important;
   border-radius: 18px !important;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.08) !important;
 }
-.brand-title { color: #F0F6FC !important; }
-.brand-sub { color: #00E5A0 !important; font-family: 'Space Mono', monospace !important; font-size: 0.68rem !important; }
-.brand-logo {
-  background: #0B1626 !important;
-  border: 1.5px solid rgba(0, 229, 160, 0.5) !important;
+.brand-title { color: #FFFFFF !important; }
+.brand-sub { color: #94A3B8 !important; }
+.rank-pill {
+  background: linear-gradient(135deg, rgba(46, 229, 157, 0.2), rgba(56, 189, 248, 0.2)) !important;
+  color: #6EE7B7 !important;
+  border: 1px solid rgba(46, 229, 157, 0.45) !important;
+}
+.seed-pill {
+  background: rgba(251, 191, 36, 0.14) !important;
+  border: 1px solid rgba(251, 191, 36, 0.45) !important;
+  color: #FDE68A !important;
+}
+.hud-btn, .q-tab {
+  background: rgba(15, 29, 50, 0.9) !important;
+  color: #E2E8F0 !important;
+  border: 1px solid rgba(148, 163, 184, 0.28) !important;
   border-radius: 12px !important;
+  transition: all 0.18s ease !important;
 }
-
-.topbar .hud-btn, .topbar .seed-pill, .topbar #rankPill {
-  background: #132540 !important;
-  color: #F0F6FC !important;
-  border: 1.5px solid rgba(148, 184, 224, 0.28) !important;
-  box-shadow: 0 3px 0 #050B14 !important;
-}
-.topbar #seedPill {
-  border-color: rgba(255, 200, 61, 0.55) !important;
-  color: #FFC83D !important;
-}
-.topbar #rankPill {
-  border-color: rgba(0, 229, 160, 0.55) !important;
-  color: #00E5A0 !important;
-}
-
-/* Physical L/R Console Shoulder Tabs */
-.quick-nav {
-  background: rgba(11, 22, 38, 0.84) !important;
-  border: 1.5px solid rgba(148, 184, 224, 0.2) !important;
-  border-radius: 16px !important;
-  padding: 6px !important;
-}
-.q-tab {
-  background: transparent !important;
-  color: #9AB0C9 !important;
-  border: 1.5px solid transparent !important;
-  border-radius: 12px !important;
-  font-weight: 700 !important;
-  transition: all .16s ease !important;
-}
-.q-tab:hover {
-  color: #F0F6FC !important;
-  background: rgba(255, 255, 255, 0.06) !important;
+.hud-btn:hover, .q-tab:hover {
+  border-color: #38BDF8 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.28) !important;
+  transform: translateY(-1px);
 }
 .q-tab.active {
-  background: #00E5A0 !important;
-  color: #06131E !important;
-  border-color: #80FFD6 !important;
-  box-shadow: 0 0 20px rgba(0, 229, 160, 0.35) !important;
+  background: linear-gradient(135deg, #10B981, #0EA5E9) !important;
+  color: #041019 !important;
+  font-weight: 700 !important;
+  border-color: transparent !important;
+  box-shadow: 0 0 22px rgba(46, 229, 157, 0.35) !important;
 }
-
-/* Collectible 3D Cartridge Hub Cards & Dark Cockpit Panels */
-.card, .game-tile, .hero-pick-card, .badge-card, .mission-card, .bin-card, .h-tile {
-  background: linear-gradient(165deg, #13243D 0%, #0D1A2D 100%) !important;
-  color: #F0F6FC !important;
-  border: 1.5px solid rgba(148, 184, 224, 0.22) !important;
+.card, .hero-split, .game-tile, .modal-card, .modal-box {
+  background: rgba(13, 24, 41, 0.88) !important;
+  backdrop-filter: blur(14px) !important;
+  border: 1px solid rgba(56, 189, 248, 0.24) !important;
   border-radius: 20px !important;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.06) !important;
+  color: #F1F5F9 !important;
 }
 .game-tile {
-  position: relative;
-  overflow: hidden;
-  transition: transform .2s cubic-bezier(.22,1,.36,1), border-color .2s ease, box-shadow .2s ease !important;
-}
-.game-tile::before {
-  content: "";
-  position: absolute; top: 0; left: 18%; right: 18%; height: 3px;
-  background: linear-gradient(90deg, transparent, #00E5A0, transparent);
-  opacity: 0.55;
-  z-index: 2;
+  transition: transform 0.22s cubic-bezier(.2,.8,.2,1), border-color 0.22s ease, box-shadow 0.22s ease !important;
 }
 .game-tile:hover {
-  transform: translateY(-5px) !important;
-  border-color: #00E5A0 !important;
-  box-shadow: 0 16px 34px rgba(0, 229, 160, 0.16), 0 0 0 1px rgba(0, 229, 160, 0.35) !important;
+  transform: translateY(-6px) !important;
+  border-color: #2EE59D !important;
+  box-shadow: 0 22px 44px rgba(0,0,0,0.55), 0 0 28px rgba(46, 229, 157, 0.22) !important;
 }
-.game-tile p, .card p, .muted {
-  color: #A6BCD6 !important;
+.hero-kicker, .pill {
+  background: rgba(56, 189, 248, 0.16) !important;
+  color: #7DD3FC !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
 }
-
-/* Glowing Console Buttons */
+.pill-gold {
+  background: rgba(251, 191, 36, 0.18) !important;
+  color: #FDE68A !important;
+  border-color: rgba(251, 191, 36, 0.4) !important;
+}
 .btn {
-  border-radius: 14px !important;
-  font-family: 'Space Grotesk', sans-serif !important;
+  border-radius: 12px !important;
   font-weight: 700 !important;
-  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45) !important;
-  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease !important;
+  text-transform: uppercase;
+  letter-spacing: 0.03em !important;
+  font-size: 0.86rem !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease !important;
 }
-.btn:hover { transform: translateY(-2px) !important; filter: brightness(1.06); }
-.btn:active { transform: translateY(2px) !important; box-shadow: 0 1px 0 rgba(0, 0, 0, 0.45) !important; }
-.btn-green { background: #00E5A0 !important; color: #05131E !important; border: 1.5px solid #7CFFCF !important; }
-.btn-gold { background: #FFC83D !important; color: #0A1320 !important; border: 1.5px solid #FFE28A !important; }
+.btn-green {
+  background: linear-gradient(135deg, #2EE59D, #10B981) !important;
+  color: #041712 !important;
+  box-shadow: 0 4px 0 #065F46, 0 0 20px rgba(46, 229, 157, 0.28) !important;
+}
+.btn-gold {
+  background: linear-gradient(135deg, #FDE047, #F59E0B) !important;
+  color: #1F1202 !important;
+  box-shadow: 0 4px 0 #92400E !important;
+}
+.btn-sky {
+  background: linear-gradient(135deg, #38BDF8, #0284C7) !important;
+  color: #031524 !important;
+  box-shadow: 0 4px 0 #075985 !important;
+}
 .btn-soft, .btn-outline {
-  background: #172B47 !important;
-  color: #E8F1FC !important;
-  border: 1.5px solid rgba(148, 184, 224, 0.3) !important;
+  background: rgba(30, 41, 59, 0.8) !important;
+  color: #E2E8F0 !important;
+  border: 1px solid rgba(148, 163, 184, 0.35) !important;
 }
-
-/* Precision WebGL Viewport Frame (Preserves .is-fs edge-to-edge) */
-.viewport:not(.is-fs) {
-  border: 2px solid rgba(0, 229, 160, 0.42) !important;
-  border-radius: 22px !important;
-  box-shadow: 0 0 0 4px rgba(0, 229, 160, 0.08), 0 18px 42px rgba(0, 0, 0, 0.55) !important;
+.btn:active { transform: translateY(2px) !important; }
+.prog-track {
+  background: rgba(15, 23, 42, 0.9) !important;
+  border: 1px solid rgba(56, 189, 248, 0.28) !important;
 }
-.feedback-bar {
-  background: #102138 !important;
-  color: #E8F1FC !important;
-  border: 1.5px solid rgba(0, 229, 160, 0.28) !important;
+.prog-fill {
+  background: linear-gradient(90deg, #2EE59D, #38BDF8, #FBBF24) !important;
 }
-
-/* Console Footer */
-.footer {
-  background: #0B1626 !important;
-  color: #D7E6F7 !important;
-  border: 1.5px solid rgba(0, 229, 160, 0.26) !important;
-  border-radius: 22px !important;
+p, .sec-sub, .game-tile-desc, label, small { color: #CBD5E1 !important; }
+input, select, textarea {
+  background: #0B1526 !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
 }
-.eco-chip {
-  background: rgba(255, 255, 255, 0.06) !important;
-  border: 1px solid rgba(148, 184, 224, 0.25) !important;
-  color: #D7E6F7 !important;
-}
-.eco-chip.on {
-  background: #00E5A0 !important;
-  color: #06131E !important;
-  border-color: #00E5A0 !important;
-}
-
-/* V3 Switcher Theme: Cyber-Mint Console Cartridge */
-.am-sw-v3 .am-sw-pill {
-  background: #0D1C30; color: #00E5A0; border: 1.8px solid #00E5A0;
-  box-shadow: 0 0 18px rgba(0,229,160,.28), 0 4px 0 #040A12;
-  font-family: 'Space Mono', monospace;
-}
-.am-sw-v3 .am-sw-drawer {
-  background: #0D1A2D; color: #F0F6FC; border: 1.8px solid rgba(0,229,160,.45);
-  box-shadow: 0 24px 60px rgba(0,0,0,.65), 0 0 0 1px rgba(0,229,160,.15);
-}
-.am-sw-v3 .am-sw-close { background: #182C47; color: #F0F6FC; }
-.am-sw-v3 .am-sw-item { background: #13253E; color: #F0F6FC; border: 1px solid rgba(148,184,224,.18); }
-.am-sw-v3 .am-sw-item.is-current { background: rgba(0,229,160,.14); border-color: #00E5A0; }
-.am-sw-v3 .am-sw-now { background: #00E5A0; color: #06131E; }
-.am-sw-v3 .am-sw-go { background: #FFC83D; color: #06131E; }
-.am-sw-v3 .am-sw-foot { border-top: 1px solid rgba(148,184,224,.18); }
-.am-sw-v3 .am-sw-portal { background: #172B47; color: #00E5A0; border: 1px solid rgba(0,229,160,.28); }
 
   </style>
 </head>
@@ -4742,47 +4635,76 @@ h1, h2, h3, .brand-title, .genre-badge, .q-tab {
    title="Kembali ke Portal Al Muttaqin Kids">← Portal Kids</a>
 
 
-<!-- AM-RADICAL-V3-SWITCHER -->
-<div id="amSwRoot" class="am-sw-root am-sw-v3">
-  <button type="button" id="amSwToggle" class="am-sw-pill" aria-expanded="false" aria-controls="amSwDrawer" title="Pindah Seri Game Al-Muttaqin">
-    <span class="am-sw-pill-ico">🕹️</span>
-    <span class="am-sw-pill-txt">CARTRIDGE</span>
+<!-- === V3 DIEGETIC CARTRIDGE SWITCHER + TACTILE MICRO-AUDIO === -->
+<style>
+#amq-cartridge-v3 {
+  position: fixed; bottom:14px;right:14px; z-index: 99990;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+#amq-cart-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 999px;
+  background: rgba(9,17,30,0.92); color: #6EE7B7; border: 2px solid #38BDF8;
+  box-shadow: 0 0 20px rgba(56,189,248,0.28); cursor: pointer;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: transform 0.15s ease;
+}
+#amq-cart-btn:hover { transform: translateY(-2px); }
+#amq-cart-tray {
+  display: none; flex-direction: column; gap: 6px;
+  margin-bottom: 8px; padding: 10px; min-width: 190px;
+  background: rgba(9,17,30,0.92); color: #6EE7B7; border: 2px solid #38BDF8;
+  border-radius: 16px; box-shadow: 0 0 20px rgba(56,189,248,0.28);
+}
+#amq-cart-tray.open { display: flex; }
+#amq-cart-tray a {
+  display: block; padding: 8px 11px; border-radius: 10px;
+  color: #6EE7B7; text-decoration: none; font-size: 12px; font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.14); transition: background 0.15s ease;
+}
+#amq-cart-tray a:hover { background: rgba(255,255,255,0.12); }
+#amq-cart-tray .amq-portal-link {
+  margin-top: 4px; background: #38BDF8; color: #111; font-weight: 800; text-align: center; border: none;
+}
+</style>
+<div id="amq-cartridge-v3" aria-label="Pindah Kaset Game Al-Muttaqin">
+  <div id="amq-cart-tray" role="menu">
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" style="">Heartopia 3D</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" style="border-color:#38BDF8;color:#38BDF8;font-weight:800;">3D Super Hub • AKTIF</a><a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" style="">Petualangan</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" style="">Jejak Kebaikan</a>
+    <a class="amq-portal-link" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
+  </div>
+  <button id="amq-cart-btn" type="button" aria-expanded="false" onclick="var t=document.getElementById('amq-cart-tray');var o=t.classList.toggle('open');this.setAttribute('aria-expanded',o);">
+    <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#38BDF8;"></span>
+    KASET GAME
   </button>
-  <div id="amSwBackdrop" class="am-sw-backdrop" hidden></div>
-  <nav id="amSwDrawer" class="am-sw-drawer" aria-label="Seri Game Al-Muttaqin Kids" hidden>
-    <div class="am-sw-head">
-      <div>
-        <div class="am-sw-kicker">AL-MUTTAQIN KIDS ARCADE</div>
-        <div class="am-sw-title">4 Dunia Game Ramah Anak</div>
-      </div>
-      <button type="button" id="amSwClose" class="am-sw-close" aria-label="Tutup">✕</button>
-    </div>
-    <div class="am-sw-list">
-      <a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/"><span class="am-sw-ico">📖</span><span class="am-sw-meta"><strong>Game #1 · Jejak Kebaikan</strong><small>Teater Kisah & Studio Hijaiyah</small></span><span class="am-sw-go">BUKA →</span></a><a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/"><span class="am-sw-ico">🧭</span><span class="am-sw-meta"><strong>Game #2 · Petualangan Kampung</strong><small>Peta Pramuka, 6 Klaster & Ujian</small></span><span class="am-sw-go">BUKA →</span></a><a class="am-sw-item is-current" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" aria-current="page"><span class="am-sw-ico">🕹️</span><span class="am-sw-meta"><strong>Game #3 · 3D Super Hub</strong><small>Open World, MOBA, Runner & Pop-It</small></span><span class="am-sw-now">SEDANG MAIN</span></a><a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><span class="am-sw-ico">🏡</span><span class="am-sw-meta"><strong>Game #4 · Heartopia 3D</strong><small>Bangun Rumah, Mancing & Online</small></span><span class="am-sw-go">BUKA →</span></a>
-    </div>
-    <div class="am-sw-foot">
-      <a class="am-sw-portal" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">🧒 Portal Al-Muttaqin Kids</a>
-      <a class="am-sw-portal" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">🕌 Portal Keluarga</a>
-    </div>
-  </nav>
 </div>
 <script>
 (function(){
-  var btn = document.getElementById('amSwToggle');
-  var drawer = document.getElementById('amSwDrawer');
-  var back = document.getElementById('amSwBackdrop');
-  var closeBtn = document.getElementById('amSwClose');
-  if(!btn || !drawer || !back) return;
-  function setOpen(open){
-    drawer.hidden = !open;
-    back.hidden = !open;
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    drawer.classList.toggle('open', open);
+  var ctx = null;
+  var kind = "synth";
+  function playTap(){
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if(!AC) return;
+      if(!ctx) ctx = new AC();
+      if(ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator();
+      var g = ctx.createGain();
+      var now = ctx.currentTime;
+      if(kind === 'wood'){ o.type='triangle'; o.frequency.setValueAtTime(520, now); o.frequency.exponentialRampToValueAtTime(240, now+0.045); }
+      else if(kind === 'synth'){ o.type='sine'; o.frequency.setValueAtTime(740, now); o.frequency.exponentialRampToValueAtTime(1120, now+0.055); }
+      else if(kind === 'paper'){ o.type='triangle'; o.frequency.setValueAtTime(340, now); o.frequency.exponentialRampToValueAtTime(180, now+0.04); }
+      else { o.type='sine'; o.frequency.setValueAtTime(587.3, now); o.frequency.exponentialRampToValueAtTime(880, now+0.07); }
+      g.gain.setValueAtTime(0.035, now);
+      g.gain.exponentialRampToValueAtTime(0.0008, now+0.075);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(now); o.stop(now+0.08);
+    } catch(e){}
   }
-  btn.addEventListener('click', function(e){ e.stopPropagation(); setOpen(drawer.hidden); });
-  back.addEventListener('click', function(){ setOpen(false); });
-  if(closeBtn) closeBtn.addEventListener('click', function(){ setOpen(false); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !drawer.hidden) setOpen(false); });
+  document.addEventListener('click', function(e){
+    if(e.target && e.target.closest && e.target.closest('button, .btn, .hud-btn, .dock-btn, .tp-btn, .nav-tab, .q-tab')){
+      playTap();
+    }
+  }, true);
 })();
 </script>
 
