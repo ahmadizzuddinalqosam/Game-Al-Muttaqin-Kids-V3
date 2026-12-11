@@ -754,251 +754,143 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<style id="spv2-radical-dna-v3-daylight">
-
-/* === NATIVE ARCADE SWITCHER BASE === */
-#sp-arcade-dock { position: fixed; z-index: 99980; }
-#sp-arcade-fab {
-  display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
-  font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
-  padding: 8px 13px; transition: transform 0.14s ease, box-shadow 0.14s ease;
-}
-#sp-arcade-fab:active { transform: translateY(2px); }
-.sp-fab-dot { width: 8px; height: 8px; border-radius: 999px; display: inline-block; }
-#sp-arcade-drawer {
-  position: fixed; width: min(296px, calc(100vw - 24px));
-  display: none; flex-direction: column; overflow: hidden;
-  z-index: 99985;
-}
-#sp-arcade-drawer.open { display: flex; animation: spPopIn 0.18s cubic-bezier(.22,1,.36,1); }
-@keyframes spPopIn { from { opacity: 0; transform: translateY(8px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.sp-sw-head { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; font-size: 11px; font-weight: 900; letter-spacing: 0.09em; }
-.sp-sw-x { background: transparent; border: none; font-size: 15px; font-weight: 900; cursor: pointer; padding: 2px 6px; color: inherit; }
-.sp-sw-list { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
-.sp-sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; text-decoration: none; transition: transform 0.12s ease; }
-.sp-sw-item:hover { transform: translateX(2px); }
-.sp-sw-t { font-size: 13px; font-weight: 800; line-height: 1.2; }
-.sp-sw-s { font-size: 11px; opacity: 0.78; margin-top: 2px; }
-.sp-sw-now, .sp-sw-go { font-size: 10px; font-weight: 900; letter-spacing: 0.06em; padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
-.sp-sw-foot { display: flex; justify-content: space-between; gap: 8px; padding: 9px 12px 11px; font-size: 11.5px; font-weight: 800; }
-.sp-sw-foot a { text-decoration: none; }
-
+<style id="unleashed-v4-cyber-arcade">
 /* ==========================================================================
-   GAME V3 RADICAL DNA (100% ZERO DARK MODE): SUNLIT DAYLIGHT ARCADE CONSOLE
-   Pure Gallery Canvas #F6F8FC • Crisp White Deck #FFFFFF • Electric Cobalt #1D4ED8
-   Sunburst Amber #F59E0B • Hyper Coral #E11D48 • Volt Mint #059669 • Deep Ink #14213D
+   GAME V3 UNLEASHED: OBSIDIAN CYBER-ARCADE 3D CONSOLE (8-IN-1 WEBGL SUPER HUB)
+   Obsidian #0B0F19 • Deck #131A2A • Neon Cobalt #3B82F6 • Arcade Gold #FFB020 • Hyper Coral #FF4D4F • Volt Mint #10B981
    ========================================================================== */
 :root {
-  --green: #059669 !important;
-  --green-deep: #14213D !important;
-  --green-mid: #1D4ED8 !important;
-  --green-soft: #DBEAFE !important;
-  --cream: #F6F8FC !important;
-  --cream-2: #E8EEF8 !important;
-  --card: #FFFFFF !important;
-  --gold: #F59E0B !important;
-  --gold-sand: #FBBF24 !important;
-  --gold-soft: #FEF3C7 !important;
-  --sky: #0284C7 !important;
-  --sky-soft: #E0F2FE !important;
-  --purple: #6D28D9 !important;
-  --purple-soft: #EDE9FE !important;
-  --coral: #E11D48 !important;
-  --ink: #14213D !important;
-  --muted: #475569 !important;
-  --border: #14213D !important;
+  --green: #10B981 !important;
+  --green-deep: #0B0F19 !important;
+  --green-mid: #3B82F6 !important;
+  --green-soft: rgba(59, 130, 246, 0.16) !important;
+  --cream: #0B0F19 !important;
+  --cream-2: #131A2A !important;
+  --card: #131A2A !important;
+  --gold: #FFB020 !important;
+  --gold-sand: #F59E0B !important;
+  --gold-soft: rgba(255, 176, 32, 0.16) !important;
+  --sky: #38BDF8 !important;
+  --sky-soft: rgba(56, 189, 248, 0.16) !important;
+  --purple: #8B5CF6 !important;
+  --purple-soft: rgba(139, 92, 246, 0.18) !important;
+  --coral: #FF4D4F !important;
+  --ink: #F8FAFC !important;
+  --muted: #94A3B8 !important;
+  --border: #26324A !important;
 }
-
 html, body {
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
-  background-color: #F6F8FC !important;
-  background-image: radial-gradient(#CBD5E1 1.3px, transparent 1.3px) !important;
-  background-size: 20px 20px !important;
-  color: #14213D !important;
+  background-color: #0B0F19 !important;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.18), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.14), transparent 38%),
+    radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 22px 22px !important;
+  color: #F8FAFC !important;
   overflow-x: hidden;
 }
 h1, h2, h3, .brand-title, .sec-title, .q-tab, .btn {
   font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif !important;
 }
-
-/* Topbar: Crisp Sunlit White Console Deck (0% Dark Mode!) */
 .topbar {
-  background: #FFFFFF !important;
-  color: #14213D !important;
-  border: 3px solid #14213D !important;
+  background: #131A2A !important;
+  color: #F8FAFC !important;
+  border: 2.5px solid #3B82F6 !important;
   border-radius: 20px !important;
-  box-shadow: 5px 5px 0 #1D4ED8 !important;
-  padding: 10px 14px !important;
+  box-shadow: 0 8px 28px rgba(59, 130, 246, 0.24) !important;
 }
-.brand-title { color: #14213D !important; letter-spacing: -0.02em; }
-.brand-sub { color: #475569 !important; }
-.brand-logo { border: 2px solid #1D4ED8 !important; background: #EFF6FF !important; border-radius: 12px !important; }
-.rank-pill {
-  background: #DBEAFE !important;
-  color: #1E3A8A !important;
-  border: 2px solid #1D4ED8 !important;
-  border-radius: 10px !important;
-  font-weight: 800 !important;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-.seed-pill {
-  background: #FEF3C7 !important;
-  color: #14213D !important;
-  border: 2px solid #14213D !important;
-  border-radius: 10px !important;
-  font-weight: 900 !important;
-  box-shadow: 0 3px 0 #F59E0B !important;
-}
-.hud-btn {
-  background: #F1F5F9 !important;
-  color: #14213D !important;
-  border: 2px solid #14213D !important;
-  border-radius: 10px !important;
-  font-weight: 700 !important;
-}
-.hud-btn:hover { background: #1D4ED8 !important; border-color: #14213D !important; color: #FFFFFF !important; }
+.brand-title { color: #FFFFFF !important; }
+.brand-sub { color: #94A3B8 !important; }
+.brand-logo { background: #FFFFFF !important; border: 2px solid #FFB020 !important; border-radius: 12px !important; }
+.rank-pill { background: #2563EB !important; color: #FFFFFF !important; border: 1.5px solid #60A5FA !important; }
+.seed-pill { background: #FFB020 !important; color: #0B0F19 !important; border: 2px solid #FFFFFF !important; font-weight: 900 !important; }
+.hud-btn { background: #1E293B !important; color: #F8FAFC !important; border: 1.5px solid #334155 !important; }
+.hud-btn:hover { background: #3B82F6 !important; border-color: #93C5FD !important; }
 
-/* Quick Nav: Sunlit Cartridge Slot Rail */
-.quick-nav { background: transparent !important; gap: 8px !important; padding: 6px 2px 10px !important; }
 .q-tab {
-  background: #FFFFFF !important;
-  color: #14213D !important;
-  border: 2.5px solid #14213D !important;
+  background: #131A2A !important;
+  color: #CBD5E1 !important;
+  border: 2px solid #26324A !important;
   border-radius: 12px !important;
-  box-shadow: 3px 3px 0 #14213D !important;
-  font-weight: 800 !important;
 }
-.q-tab:hover { background: #FEF3C7 !important; transform: translateY(-2px); }
+.q-tab:hover { border-color: #FFB020 !important; color: #FFFFFF !important; }
 .q-tab.active {
-  background: #1D4ED8 !important;
+  background: #FF4D4F !important;
   color: #FFFFFF !important;
-  border-color: #14213D !important;
-  box-shadow: 3px 3px 0 #F59E0B !important;
+  border-color: #FF8789 !important;
+  box-shadow: 0 4px 16px rgba(255, 77, 79, 0.4) !important;
 }
-
-/* Hero Split: 100% Sunlit Sky-Blue & Crisp White Featured Cartridge Banner (0% Dark Mode!) */
 .hero-split {
-  background: linear-gradient(125deg, #EFF6FF 0%, #DBEAFE 52%, #FEF3C7 100%) !important;
-  color: #14213D !important;
-  border: 3px solid #14213D !important;
+  background: linear-gradient(135deg, #131A2A 0%, #1E2B58 55%, #2563EB 100%) !important;
+  border: 2.5px solid #3B82F6 !important;
   border-radius: 24px !important;
-  box-shadow: 7px 7px 0 #1D4ED8 !important;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5) !important;
 }
-.hero-left h1 { color: #14213D !important; }
-.hero-left p { color: #334155 !important; }
-.hero-kicker {
-  background: #FEF08A !important;
-  color: #14213D !important;
-  border: 2px solid #14213D !important;
-  border-radius: 8px !important;
-  font-weight: 900 !important;
-  letter-spacing: 0.06em;
-}
-.hero-right img {
-  border: 3px solid #14213D !important;
-  border-radius: 18px !important;
-  box-shadow: 5px 5px 0 #F59E0B !important;
-}
-.prog-track { background: #FFFFFF !important; border: 2px solid #14213D !important; border-radius: 999px !important; }
-.prog-fill { background: linear-gradient(90deg, #1D4ED8, #F59E0B) !important; }
-
-/* Cards & 3D Game Cartridges */
+.hero-kicker { background: #FFB020 !important; color: #0B0F19 !important; font-weight: 900 !important; }
 .card {
-  background: #FFFFFF !important;
-  border: 3px solid #14213D !important;
+  background: #131A2A !important;
+  border: 2px solid #26324A !important;
   border-radius: 22px !important;
-  box-shadow: 6px 6px 0 #CBD5E1 !important;
+  color: #F8FAFC !important;
 }
+.sec-title { color: #FFFFFF !important; }
+.sec-sub { color: #94A3B8 !important; }
 .game-tile {
-  background: #FFFFFF !important;
-  border: 3px solid #14213D !important;
+  background: #182235 !important;
+  border: 2px solid #2E3D59 !important;
   border-radius: 18px !important;
-  box-shadow: 5px 5px 0 #14213D !important;
-  transition: transform 0.14s ease, box-shadow 0.14s ease !important;
-}
-.game-tile::before {
-  content: "";
-  display: block;
-  height: 7px;
-  background: repeating-linear-gradient(90deg, #1D4ED8 0 20px, #F59E0B 20px 40px, #E11D48 40px 60px, #059669 60px 80px);
+  color: #F8FAFC !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important;
 }
 .game-tile:hover {
-  transform: translate(-2px, -3px) !important;
-  box-shadow: 8px 8px 0 #1D4ED8 !important;
+  transform: translateY(-4px) !important;
+  border-color: #FFB020 !important;
+  box-shadow: 0 16px 32px rgba(255, 176, 32, 0.22) !important;
 }
-.genre-badge {
-  background: #FEF08A !important;
-  color: #14213D !important;
-  border: 2px solid #14213D !important;
-  border-radius: 8px !important;
-  font-weight: 900 !important;
-}
-.best-badge {
-  background: #D1FAE5 !important;
-  color: #065F46 !important;
-  border: 2px solid #14213D !important;
-  border-radius: 8px !important;
-}
-
-/* Tactile Daylight Arcade Buttons */
-.btn {
-  border: 2.5px solid #14213D !important;
-  border-radius: 13px !important;
-  box-shadow: 0 4px 0 #14213D !important;
-  font-weight: 800 !important;
-}
-.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #14213D !important; }
-.btn:active { transform: translateY(3px) !important; box-shadow: 0 1px 0 #14213D !important; }
-.btn-gold { background: #FBBF24 !important; color: #14213D !important; }
-.btn-purple { background: #6D28D9 !important; color: #FFFFFF !important; }
-.btn-sky { background: #0284C7 !important; color: #FFFFFF !important; }
-.btn-green { background: #059669 !important; color: #FFFFFF !important; }
-
-/* 3D WebGL Viewports: Crisp Sunlit Cobalt Frame */
+.game-tile h3, .game-tile-body h3 { color: #FFFFFF !important; }
+.game-tile p, .game-tile-body p { color: #CBD5E1 !important; }
 .viewport-3d {
-  border: 4px solid #14213D !important;
+  border: 3px solid #3B82F6 !important;
   border-radius: 20px !important;
-  box-shadow: 0 8px 0 #1D4ED8 !important;
-  background: #E0F2FE !important;
+  box-shadow: 0 0 0 1px rgba(255,176,32,0.35), 0 18px 42px rgba(0,0,0,0.6) !important;
 }
-.hud-glass {
-  background: rgba(255, 255, 255, 0.94) !important;
-  color: #14213D !important;
-  border: 2px solid #14213D !important;
-  border-radius: 12px !important;
-  box-shadow: 0 3px 0 #1D4ED8 !important;
-}
-.dpad button, .skill-btn {
-  border: 2.5px solid #14213D !important;
-  box-shadow: 0 4px 0 #14213D !important;
-  font-family: 'Bricolage Grotesque', sans-serif !important;
-}
+.btn { border: 2px solid rgba(255,255,255,0.22) !important; border-radius: 13px !important; font-weight: 800 !important; }
+.btn-gold { background: #FFB020 !important; color: #0B0F19 !important; }
+.btn-purple { background: #8B5CF6 !important; color: #FFFFFF !important; }
+.btn-sky { background: #0EA5E9 !important; color: #FFFFFF !important; }
+.btn-soft { background: #1E293B !important; color: #F8FAFC !important; border-color: #334155 !important; }
+.modal-card, .modal-box { background: #131A2A !important; color: #F8FAFC !important; border: 2px solid #3B82F6 !important; }
 
-/* Native Switcher Theme V3 (100% Sunlit Daylight Cartridge) */
-#sp-arcade-dock.sw-v3 { bottom: 14px; left: 14px; }
-.sw-v3 #sp-arcade-fab {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  background: #FFFFFF; color: #14213D;
-  border: 2.5px solid #14213D; border-radius: 12px;
-  box-shadow: 4px 4px 0 #1D4ED8;
+/* Native Obsidian Arcade Switcher */
+#sp-arcade-dock { position: fixed; bottom: 14px; left: 14px; z-index: 99980; }
+#sp-arcade-fab {
+  display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+  font-family: 'Bricolage Grotesque', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.05em;
+  padding: 8px 14px; background: #131A2A; color: #FFB020;
+  border: 2px solid #FFB020; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.45);
 }
-.sw-v3 .sp-fab-dot { background: #E11D48; }
-.sw-v3 #sp-arcade-drawer {
-  bottom: 58px; left: 14px;
-  background: #FFFFFF; color: #14213D;
-  border: 3px solid #14213D; border-radius: 18px;
-  box-shadow: 6px 6px 0 #1D4ED8;
+.sp-fab-dot { width: 8px; height: 8px; border-radius: 999px; background: #FF4D4F; display: inline-block; }
+#sp-arcade-drawer {
+  position: fixed; bottom: 58px; left: 14px; width: min(296px, calc(100vw - 24px));
+  display: none; flex-direction: column; overflow: hidden; z-index: 99985;
+  background: #131A2A; color: #F8FAFC; border: 2px solid #3B82F6; border-radius: 18px;
+  box-shadow: 0 18px 42px rgba(0,0,0,0.65);
 }
-.sw-v3 .sp-sw-head { background: #DBEAFE; color: #14213D; border-bottom: 2px solid #14213D; }
-.sw-v3 .sp-sw-item { background: #F8FAFC; color: #14213D; border: 2px solid #14213D; border-radius: 11px; }
-.sw-v3 .sp-sw-item.is-current { background: #FEF3C7; }
-.sw-v3 .sp-sw-now { background: #1D4ED8; color: #FFFFFF; }
-.sw-v3 .sp-sw-go { background: #E11D48; color: #FFFFFF; }
-.sw-v3 .sp-sw-foot { background: #EFF6FF; border-top: 2px solid #14213D; }
-.sw-v3 .sp-sw-foot a { color: #1D4ED8; }
-
+#sp-arcade-drawer.open { display: flex; }
+.sp-sw-head { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; background: #0B0F19; color: #FFB020; font-size: 11px; font-weight: 900; letter-spacing: 0.09em; }
+.sp-sw-x { background: transparent; border: none; color: #F8FAFC; font-size: 15px; font-weight: 900; cursor: pointer; }
+.sp-sw-list { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
+.sp-sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; background: #182235; color: #F8FAFC; border: 1.5px solid #26324A; border-radius: 11px; text-decoration: none; }
+.sp-sw-item.is-current { border-color: #FFB020; background: #1F2B44; }
+.sp-sw-t { font-size: 13px; font-weight: 800; }
+.sp-sw-s { font-size: 11px; color: #94A3B8; margin-top: 2px; }
+.sp-sw-now { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #3B82F6; color: #FFF; }
+.sp-sw-go { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #FF4D4F; color: #FFF; }
+.sp-sw-foot { display: flex; justify-content: space-between; padding: 10px 12px; background: #0B0F19; border-top: 1px solid #26324A; font-size: 11.5px; font-weight: 800; }
+.sp-sw-foot a { color: #FFB020; text-decoration: none; }
 </style>
+
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
@@ -4727,11 +4619,8 @@ h1, h2, h3, .brand-title, .sec-title, .q-tab, .btn {
 
 
 
-
-<!-- SUPER PROMPT V2.0: NATIVE ARCADE SWITCHER (V3) -->
-<div id="sp-arcade-dock" class="sw-v3">
-  <button id="sp-arcade-fab" type="button" aria-label="Buka Menu Seri Game Al-Muttaqin"
-    onclick="document.getElementById('sp-arcade-drawer').classList.toggle('open')">
+<div id="sp-arcade-dock">
+  <button id="sp-arcade-fab" type="button" onclick="document.getElementById('sp-arcade-drawer').classList.toggle('open')">
     <span class="sp-fab-dot"></span><span>CONSOLE • SERI #3</span>
   </button>
   <div id="sp-arcade-drawer" role="dialog" aria-label="Pindah Game & Portal">
@@ -4740,9 +4629,9 @@ h1, h2, h3, .brand-title, .sec-title, .q-tab, .btn {
       <button type="button" class="sp-sw-x" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open')">✕</button>
     </div>
     <div class="sp-sw-list">
-      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><div><div class="sp-sw-t">Heartopia 3D</div><div class="sp-sw-s">Bangun Rumah & Online</div></div><span class="sp-sw-go">MAIN →</span></a>
+      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><div><div class="sp-sw-t">Heartopia 3D</div><div class="sp-sw-s">Bangun Rumah &amp; Online</div></div><span class="sp-sw-go">MAIN →</span></a>
       <a class="sp-sw-item is-current" href="#" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open');return false;"><div><div class="sp-sw-t">Super Hub 3D</div><div class="sp-sw-s">8-in-1 WebGL Arcade</div></div><span class="sp-sw-now">AKTIF</span></a>
-      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/"><div><div class="sp-sw-t">Petualangan Kampung</div><div class="sp-sw-s">Atlas & Ujian MUMTAZ</div></div><span class="sp-sw-go">MAIN →</span></a>
+      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/"><div><div class="sp-sw-t">Petualangan Kampung</div><div class="sp-sw-s">Atlas &amp; Ujian MUMTAZ</div></div><span class="sp-sw-go">MAIN →</span></a>
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/"><div><div class="sp-sw-t">Jejak Kebaikan</div><div class="sp-sw-s">Kisah Keluarga #1</div></div><span class="sp-sw-go">MAIN →</span></a>
     </div>
     <div class="sp-sw-foot">
