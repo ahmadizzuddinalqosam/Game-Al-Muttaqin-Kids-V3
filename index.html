@@ -6,13 +6,16 @@
   <meta name="theme-color" content="#185B43" />
   <meta name="description" content="Al Muttaqin Kids V5 — Full 3D WebGL Super Game Hub (Three.js). Open World 3D Kampung + Sepeda Lipat, Hero Arena 3D MOBA, Endless Runner 3D, Match-3 3D, Satisgame 3D Pop-It & ASMR, Peta Bangun Kampung 3D, Sortir 3D, dan Studio 28 Huruf Hijaiyah." />
   <title>Al Muttaqin Kids V5.5 — Full 3D WebGL Super Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@600;700;800&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
+
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icon-512.png" />
   <link rel="apple-touch-icon" href="assets/icon-512.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=Poppins:wght@600;700;800&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
-  <!-- Three.js WebGL Engine (Official UMD r149 + Triple CDN Fallback) -->
+
+
+<!-- Three.js WebGL Engine (Official UMD r149 + Triple CDN Fallback) -->
   <script>
     (function loadThreeChain() {
       var urls = [
@@ -34,8 +37,15 @@
       next();
     })();
   </script>
-  <style>
-    :root {
+  <style id="al-muttaqin-6layer-css">
+@layer base, theme, dock, responsive;
+
+:root {
+  --sp-focus-ring: #38BDF8;
+}
+
+@layer base {
+:root {
       --green: #185B43;
       --green-deep: #0F3F2E;
       --green-mid: #237A5B;
@@ -293,7 +303,7 @@
       user-select: none;
     }
     @media (max-width: 700px) { .viewport-3d { height: 390px; } }
-    .viewport-3d canvas[data-webgl="1"] { display: block; width: 100% !important; height: 100% !important; }
+    .viewport-3d canvas[data-webgl="1"] { display: block; width: 100%; height: 100%; }
 
     /* FLOATING GLASS HUD OVER 3D VIEWPORT */
     .hud-overlay-top {
@@ -325,8 +335,8 @@
       position: absolute;
       bottom: 12px;
       right: 12px;
-      width: 132px !important;
-      height: 96px !important;
+      width: 132px;
+      height: 96px;
       border-radius: 14px;
       border: 2.5px solid #F2C94C;
       background: rgba(15, 63, 46, 0.84);
@@ -336,7 +346,7 @@
       overflow: hidden;
     }
     @media (max-width: 640px) {
-      .minimap-overlay { width: 104px !important; height: 76px !important; bottom: 8px; right: 8px; }
+      .minimap-overlay { width: 104px; height: 76px; bottom: 8px; right: 8px; }
     }
     .toast-overlay {
       position: absolute;
@@ -635,26 +645,26 @@
     .viewport-3d.is-fs,
     .viewport-3d:fullscreen,
     .viewport-3d:-webkit-full-screen {
-      position: fixed !important;
-      inset: 0 !important;
-      width: 100vw !important;
-      height: 100dvh !important;
-      height: 100vh !important;
-      max-width: none !important;
-      max-height: none !important;
-      margin: 0 !important;
-      border-radius: 0 !important;
-      border: none !important;
-      z-index: 950 !important;
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      height: 100vh;
+      max-width: none;
+      max-height: none;
+      margin: 0;
+      border-radius: 0;
+      border: none;
+      z-index: 950;
     }
-    body.pseudo-fs-lock { overflow: hidden !important; }
+    body.pseudo-fs-lock { overflow: hidden; }
 
     /* Floating controls shown ONLY when 3D viewport is in Full Screen */
-    .fs-only { display: none !important; }
+    .fs-only { display: none; }
     .viewport-3d.is-fs .fs-only,
     .viewport-3d:fullscreen .fs-only,
     .viewport-3d:-webkit-full-screen .fs-only {
-      display: flex !important;
+      display: flex;
     }
     .fs-actions-br {
       position: absolute;
@@ -719,9 +729,263 @@
       .hub-grid { grid-template-columns: repeat(4, 1fr); }
     }
 
-    .hidden { display: none !important; }
-    @media print { .topbar, .quick-nav, .footer, .no-print { display: none !important; } body { background: #fff !important; } .card { border: none !important; box-shadow: none !important; } }
-  </style>
+    .hidden { display: none; }
+    @media print { .topbar, .quick-nav, .footer, .no-print { display: none; } body { background: #fff; } .card { border: none; box-shadow: none; } }
+}
+
+@layer theme {
+/* ==========================================================================
+   GAME V3 UNLEASHED: OBSIDIAN CYBER-ARCADE 3D CONSOLE (8-IN-1 WEBGL SUPER HUB)
+   Obsidian #0B0F19 • Deck #131A2A • Neon Cobalt #3B82F6 • Arcade Gold #FFB020 • Hyper Coral #FF4D4F • Volt Mint #10B981
+   ========================================================================== */
+:root {
+  --green: #10B981;
+  --green-deep: #0B0F19;
+  --green-mid: #3B82F6;
+  --green-soft: rgba(59, 130, 246, 0.16);
+  --cream: #0B0F19;
+  --cream-2: #131A2A;
+  --card: #131A2A;
+  --gold: #FFB020;
+  --gold-sand: #F59E0B;
+  --gold-soft: rgba(255, 176, 32, 0.16);
+  --sky: #38BDF8;
+  --sky-soft: rgba(56, 189, 248, 0.16);
+  --purple: #8B5CF6;
+  --purple-soft: rgba(139, 92, 246, 0.18);
+  --coral: #FF4D4F;
+  --ink: #F8FAFC;
+  --muted: #94A3B8;
+  --border: #26324A;
+}
+html, body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #0B0F19;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.18), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.14), transparent 38%),
+    radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+  color: #F8FAFC;
+  overflow-x: hidden;
+}
+h1, h2, h3, .brand-title, .sec-title, .q-tab, .btn {
+  font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+}
+.topbar {
+  background: #131A2A;
+  color: #F8FAFC;
+  border: 2.5px solid #3B82F6;
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(59, 130, 246, 0.24);
+}
+.brand-title { color: #FFFFFF; }
+.brand-sub { color: #94A3B8; }
+.brand-logo { background: #FFFFFF; border: 2px solid #FFB020; border-radius: 12px; }
+.rank-pill { background: #2563EB; color: #FFFFFF; border: 1.5px solid #60A5FA; }
+.seed-pill { background: #FFB020; color: #0B0F19; border: 2px solid #FFFFFF; font-weight: 900; }
+.hud-btn { background: #1E293B; color: #F8FAFC; border: 1.5px solid #334155; }
+.hud-btn:hover { background: #3B82F6; border-color: #93C5FD; }
+
+.q-tab {
+  background: #131A2A;
+  color: #CBD5E1;
+  border: 2px solid #26324A;
+  border-radius: 12px;
+}
+.q-tab:hover { border-color: #FFB020; color: #FFFFFF; }
+.q-tab.active {
+  background: #FF4D4F;
+  color: #FFFFFF;
+  border-color: #FF8789;
+  box-shadow: 0 4px 16px rgba(255, 77, 79, 0.4);
+}
+.hero-split {
+  background: linear-gradient(135deg, #131A2A 0%, #1E2B58 55%, #2563EB 100%);
+  border: 2.5px solid #3B82F6;
+  border-radius: 24px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+}
+.hero-kicker { background: #FFB020; color: #0B0F19; font-weight: 900; }
+.card {
+  background: #131A2A;
+  border: 2px solid #26324A;
+  border-radius: 22px;
+  color: #F8FAFC;
+}
+.sec-title { color: #FFFFFF; }
+.sec-sub { color: #94A3B8; }
+.game-tile {
+  background: #182235;
+  border: 2px solid #2E3D59;
+  border-radius: 18px;
+  color: #F8FAFC;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+.game-tile:hover {
+  transform: translateY(-4px);
+  border-color: #FFB020;
+  box-shadow: 0 16px 32px rgba(255, 176, 32, 0.22);
+}
+.game-tile h3, .game-tile-body h3 { color: #FFFFFF; }
+.game-tile p, .game-tile-body p { color: #CBD5E1; }
+.viewport-3d {
+  border: 3px solid #3B82F6;
+  border-radius: 20px;
+  box-shadow: 0 0 0 1px rgba(255,176,32,0.35), 0 18px 42px rgba(0,0,0,0.6);
+}
+.btn { border: 2px solid rgba(255,255,255,0.22); border-radius: 13px; font-weight: 800; }
+.btn-gold { background: #FFB020; color: #0B0F19; }
+.btn-purple { background: #8B5CF6; color: #FFFFFF; }
+.btn-sky { background: #0EA5E9; color: #FFFFFF; }
+.btn-soft { background: #1E293B; color: #F8FAFC; border-color: #334155; }
+.modal-card, .modal-box { background: #131A2A; color: #F8FAFC; border: 2px solid #3B82F6; }
+
+/* Native Obsidian Arcade Switcher */
+#sp-arcade-dock { position: fixed; bottom: 14px; left: 14px; z-index: 99980; }
+#sp-arcade-fab {
+  display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+  font-family: 'Bricolage Grotesque', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.05em;
+  padding: 8px 14px; background: #131A2A; color: #FFB020;
+  border: 2px solid #FFB020; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+}
+.sp-fab-dot { width: 8px; height: 8px; border-radius: 999px; background: #FF4D4F; display: inline-block; }
+#sp-arcade-drawer {
+  position: fixed; bottom: 58px; left: 14px; width: min(296px, calc(100vw - 24px));
+  display: none; flex-direction: column; overflow: hidden; z-index: 99985;
+  background: #131A2A; color: #F8FAFC; border: 2px solid #3B82F6; border-radius: 18px;
+  box-shadow: 0 18px 42px rgba(0,0,0,0.65);
+}
+#sp-arcade-drawer.open { display: flex; }
+.sp-sw-head { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; background: #0B0F19; color: #FFB020; font-size: 11px; font-weight: 900; letter-spacing: 0.09em; }
+.sp-sw-x { background: transparent; border: none; color: #F8FAFC; font-size: 15px; font-weight: 900; cursor: pointer; }
+.sp-sw-list { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
+.sp-sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; background: #182235; color: #F8FAFC; border: 1.5px solid #26324A; border-radius: 11px; text-decoration: none; }
+.sp-sw-item.is-current { border-color: #FFB020; background: #1F2B44; }
+.sp-sw-t { font-size: 13px; font-weight: 800; }
+.sp-sw-s { font-size: 11px; color: #94A3B8; margin-top: 2px; }
+.sp-sw-now { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #3B82F6; color: #FFF; }
+.sp-sw-go { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #FF4D4F; color: #FFF; }
+.sp-sw-foot { display: flex; justify-content: space-between; padding: 10px 12px; background: #0B0F19; border-top: 1px solid #26324A; font-size: 11.5px; font-weight: 800; }
+.sp-sw-foot a { color: #FFB020; text-decoration: none; }
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms; transition-duration: 0.01ms; }
+}
+
+/* V3 BEYOND-LIMITS: CYBER-ARCADE BEZEL CALIBRATION & CARTRIDGE SPRING */
+.game-tile, .btn, .q-tab {
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease;
+}
+.viewport-3d {
+  box-shadow: 0 0 0 3px #0B0F19, 0 0 0 5px rgba(59,130,246,0.45), 0 12px 30px rgba(0,0,0,0.45);
+}
+}
+
+@layer dock {
+
+/* === 6-LAYER ACCESSIBLE CARTRIDGE DOCK & TOUCH PRECISION === */
+#sp-arcade-fab {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+#sp-arcade-fab:focus-visible,
+.sp-sw-item:focus-visible,
+.sp-sw-x:focus-visible,
+.sp-sw-fs:focus-visible,
+.sp-sw-foot a:focus-visible {
+  outline: 2.5px solid var(--sp-focus-ring, #D4A037);
+  outline-offset: 2px;
+}
+.sp-sw-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sp-sw-fs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+.sp-sw-fs:hover { opacity: 1; }
+.sp-sw-fs:active { transform: scale(0.96); }
+.sp-sw-x {
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sp-sw-foot.sp-sw-foot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+.sp-sw-foot.sp-sw-foot-grid a {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+}
+
+@layer responsive {
+html, body { max-width: 100vw; }
+button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: manipulation; }
+#sp-arcade-dock { padding-bottom: env(safe-area-inset-bottom, 0px); }
+@media (max-width: 390px) {
+  .topbar { padding: 8px 10px; gap: 6px; }
+  .brand-title, .brand-name { font-size: 0.95rem; }
+  .hud-btn { padding: 5px 8px; font-size: 11px; }
+  #sp-arcade-fab { padding: 7px 10px; font-size: 11px; }
+}
+
+@media (max-width: 380px) {
+  #sp-arcade-dock {
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+    left: 10px;
+  }
+  #sp-arcade-drawer {
+    bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+    left: 10px;
+    width: calc(100vw - 20px);
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
+}
+
+}
+</style>
 
   <!-- SEO & Structured Data (Auto-Optimized) -->
   <meta name="robots" content="index, follow">
@@ -751,182 +1015,12 @@
   <meta name="twitter:title" content="Game Al Muttaqin Kids V3 — Full 3D WebGL Super Hub" />
   <meta name="twitter:description" content="Seri ke-3 Game Al Muttaqin Kids: Open World 3D Kampung, Hero Arena, dan Studio 28 Huruf Hijaiyah." />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<style id="unleashed-v4-cyber-arcade">
-/* ==========================================================================
-   GAME V3 UNLEASHED: OBSIDIAN CYBER-ARCADE 3D CONSOLE (8-IN-1 WEBGL SUPER HUB)
-   Obsidian #0B0F19 • Deck #131A2A • Neon Cobalt #3B82F6 • Arcade Gold #FFB020 • Hyper Coral #FF4D4F • Volt Mint #10B981
-   ========================================================================== */
-:root {
-  --green: #10B981 !important;
-  --green-deep: #0B0F19 !important;
-  --green-mid: #3B82F6 !important;
-  --green-soft: rgba(59, 130, 246, 0.16) !important;
-  --cream: #0B0F19 !important;
-  --cream-2: #131A2A !important;
-  --card: #131A2A !important;
-  --gold: #FFB020 !important;
-  --gold-sand: #F59E0B !important;
-  --gold-soft: rgba(255, 176, 32, 0.16) !important;
-  --sky: #38BDF8 !important;
-  --sky-soft: rgba(56, 189, 248, 0.16) !important;
-  --purple: #8B5CF6 !important;
-  --purple-soft: rgba(139, 92, 246, 0.18) !important;
-  --coral: #FF4D4F !important;
-  --ink: #F8FAFC !important;
-  --muted: #94A3B8 !important;
-  --border: #26324A !important;
-}
-html, body {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
-  background-color: #0B0F19 !important;
-  background-image:
-    radial-gradient(circle at 18% 12%, rgba(59, 130, 246, 0.18), transparent 40%),
-    radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.14), transparent 38%),
-    radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px) !important;
-  background-size: 100% 100%, 100% 100%, 22px 22px !important;
-  color: #F8FAFC !important;
-  overflow-x: hidden;
-}
-h1, h2, h3, .brand-title, .sec-title, .q-tab, .btn {
-  font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif !important;
-}
-.topbar {
-  background: #131A2A !important;
-  color: #F8FAFC !important;
-  border: 2.5px solid #3B82F6 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 8px 28px rgba(59, 130, 246, 0.24) !important;
-}
-.brand-title { color: #FFFFFF !important; }
-.brand-sub { color: #94A3B8 !important; }
-.brand-logo { background: #FFFFFF !important; border: 2px solid #FFB020 !important; border-radius: 12px !important; }
-.rank-pill { background: #2563EB !important; color: #FFFFFF !important; border: 1.5px solid #60A5FA !important; }
-.seed-pill { background: #FFB020 !important; color: #0B0F19 !important; border: 2px solid #FFFFFF !important; font-weight: 900 !important; }
-.hud-btn { background: #1E293B !important; color: #F8FAFC !important; border: 1.5px solid #334155 !important; }
-.hud-btn:hover { background: #3B82F6 !important; border-color: #93C5FD !important; }
 
-.q-tab {
-  background: #131A2A !important;
-  color: #CBD5E1 !important;
-  border: 2px solid #26324A !important;
-  border-radius: 12px !important;
-}
-.q-tab:hover { border-color: #FFB020 !important; color: #FFFFFF !important; }
-.q-tab.active {
-  background: #FF4D4F !important;
-  color: #FFFFFF !important;
-  border-color: #FF8789 !important;
-  box-shadow: 0 4px 16px rgba(255, 77, 79, 0.4) !important;
-}
-.hero-split {
-  background: linear-gradient(135deg, #131A2A 0%, #1E2B58 55%, #2563EB 100%) !important;
-  border: 2.5px solid #3B82F6 !important;
-  border-radius: 24px !important;
-  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5) !important;
-}
-.hero-kicker { background: #FFB020 !important; color: #0B0F19 !important; font-weight: 900 !important; }
-.card {
-  background: #131A2A !important;
-  border: 2px solid #26324A !important;
-  border-radius: 22px !important;
-  color: #F8FAFC !important;
-}
-.sec-title { color: #FFFFFF !important; }
-.sec-sub { color: #94A3B8 !important; }
-.game-tile {
-  background: #182235 !important;
-  border: 2px solid #2E3D59 !important;
-  border-radius: 18px !important;
-  color: #F8FAFC !important;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important;
-}
-.game-tile:hover {
-  transform: translateY(-4px) !important;
-  border-color: #FFB020 !important;
-  box-shadow: 0 16px 32px rgba(255, 176, 32, 0.22) !important;
-}
-.game-tile h3, .game-tile-body h3 { color: #FFFFFF !important; }
-.game-tile p, .game-tile-body p { color: #CBD5E1 !important; }
-.viewport-3d {
-  border: 3px solid #3B82F6 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 0 0 1px rgba(255,176,32,0.35), 0 18px 42px rgba(0,0,0,0.6) !important;
-}
-.btn { border: 2px solid rgba(255,255,255,0.22) !important; border-radius: 13px !important; font-weight: 800 !important; }
-.btn-gold { background: #FFB020 !important; color: #0B0F19 !important; }
-.btn-purple { background: #8B5CF6 !important; color: #FFFFFF !important; }
-.btn-sky { background: #0EA5E9 !important; color: #FFFFFF !important; }
-.btn-soft { background: #1E293B !important; color: #F8FAFC !important; border-color: #334155 !important; }
-.modal-card, .modal-box { background: #131A2A !important; color: #F8FAFC !important; border: 2px solid #3B82F6 !important; }
 
-/* Native Obsidian Arcade Switcher */
-#sp-arcade-dock { position: fixed; bottom: 14px; left: 14px; z-index: 99980; }
-#sp-arcade-fab {
-  display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
-  font-family: 'Bricolage Grotesque', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.05em;
-  padding: 8px 14px; background: #131A2A; color: #FFB020;
-  border: 2px solid #FFB020; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.45);
-}
-.sp-fab-dot { width: 8px; height: 8px; border-radius: 999px; background: #FF4D4F; display: inline-block; }
-#sp-arcade-drawer {
-  position: fixed; bottom: 58px; left: 14px; width: min(296px, calc(100vw - 24px));
-  display: none; flex-direction: column; overflow: hidden; z-index: 99985;
-  background: #131A2A; color: #F8FAFC; border: 2px solid #3B82F6; border-radius: 18px;
-  box-shadow: 0 18px 42px rgba(0,0,0,0.65);
-}
-#sp-arcade-drawer.open { display: flex; }
-.sp-sw-head { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; background: #0B0F19; color: #FFB020; font-size: 11px; font-weight: 900; letter-spacing: 0.09em; }
-.sp-sw-x { background: transparent; border: none; color: #F8FAFC; font-size: 15px; font-weight: 900; cursor: pointer; }
-.sp-sw-list { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
-.sp-sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; background: #182235; color: #F8FAFC; border: 1.5px solid #26324A; border-radius: 11px; text-decoration: none; }
-.sp-sw-item.is-current { border-color: #FFB020; background: #1F2B44; }
-.sp-sw-t { font-size: 13px; font-weight: 800; }
-.sp-sw-s { font-size: 11px; color: #94A3B8; margin-top: 2px; }
-.sp-sw-now { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #3B82F6; color: #FFF; }
-.sp-sw-go { font-size: 10px; font-weight: 900; padding: 3px 7px; border-radius: 6px; background: #FF4D4F; color: #FFF; }
-.sp-sw-foot { display: flex; justify-content: space-between; padding: 10px 12px; background: #0B0F19; border-top: 1px solid #26324A; font-size: 11.5px; font-weight: 800; }
-.sp-sw-foot a { color: #FFB020; text-decoration: none; }
-</style>
 
-<style id="spv3-game-360">
-html, body { max-width: 100vw; }
-button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: manipulation; }
-#sp-arcade-dock { padding-bottom: env(safe-area-inset-bottom, 0px); }
-@media (max-width: 390px) {
-  .topbar { padding: 8px 10px !important; gap: 6px !important; }
-  .brand-title, .brand-name { font-size: 0.95rem !important; }
-  .hud-btn { padding: 5px 8px !important; font-size: 11px !important; }
-  #sp-arcade-fab { padding: 7px 10px !important; font-size: 11px !important; }
-}
-</style>
 
-<style id="bl-g3">
 
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9990;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
-}
 
-/* V3 BEYOND-LIMITS: CYBER-ARCADE BEZEL CALIBRATION & CARTRIDGE SPRING */
-.game-tile, .btn, .q-tab {
-  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease !important;
-}
-.viewport-3d {
-  box-shadow: 0 0 0 3px #0B0F19, 0 0 0 5px rgba(59,130,246,0.45), 0 12px 30px rgba(0,0,0,0.45) !important;
-}
-
-</style>
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
@@ -4655,27 +4749,90 @@ body::after {
 
 
 
-<div id="sp-arcade-dock">
-  <button id="sp-arcade-fab" type="button" onclick="document.getElementById('sp-arcade-drawer').classList.toggle('open')">
-    <span class="sp-fab-dot"></span><span>CONSOLE • SERI #3</span>
+<div id="sp-arcade-dock" class="sw-v3">
+  <button id="sp-arcade-fab" type="button" aria-label="Buka Menu Seri Game Al-Muttaqin" aria-expanded="false" aria-controls="sp-arcade-drawer">
+    <span class="sp-fab-dot" aria-hidden="true"></span><span>CONSOLE • SERI #3</span>
   </button>
-  <div id="sp-arcade-drawer" role="dialog" aria-label="Pindah Game & Portal">
+  <div id="sp-arcade-drawer" role="dialog" aria-label="Pindah Game &amp; Portal Ekosistem">
     <div class="sp-sw-head">
       <span>SERI GAME AL-MUTTAQIN</span>
-      <button type="button" class="sp-sw-x" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open')">✕</button>
+      <div class="sp-sw-actions">
+        <button type="button" id="sp-sw-fs" class="sp-sw-fs" aria-label="Mode Layar Penuh" title="Layar Penuh">⛶ Penuh</button>
+        <button type="button" class="sp-sw-x" data-sp-close="1" aria-label="Tutup Menu">✕</button>
+      </div>
     </div>
     <div class="sp-sw-list">
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><div><div class="sp-sw-t">Heartopia 3D</div><div class="sp-sw-s">Bangun Rumah &amp; Online</div></div><span class="sp-sw-go">MAIN →</span></a>
-      <a class="sp-sw-item is-current" href="#" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open');return false;"><div><div class="sp-sw-t">Super Hub 3D</div><div class="sp-sw-s">8-in-1 WebGL Arcade</div></div><span class="sp-sw-now">AKTIF</span></a>
+      <a class="sp-sw-item is-current" href="#" aria-current="page" data-sp-close="1"><div><div class="sp-sw-t">Super Hub 3D</div><div class="sp-sw-s">8-in-1 WebGL Arcade</div></div><span class="sp-sw-now">AKTIF</span></a>
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/"><div><div class="sp-sw-t">Petualangan Kampung</div><div class="sp-sw-s">Atlas &amp; Ujian MUMTAZ</div></div><span class="sp-sw-go">MAIN →</span></a>
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/"><div><div class="sp-sw-t">Jejak Kebaikan</div><div class="sp-sw-s">Kisah Keluarga #1</div></div><span class="sp-sw-go">MAIN →</span></a>
     </div>
-    <div class="sp-sw-foot">
+    <div class="sp-sw-foot sp-sw-foot-grid">
       <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
       <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">Portal Induk</a>
+      <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/daftar-ngaji.html">Daftar Ngaji</a>
+      <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/tawaquf-akbar-2027.html">Tawaquf 2027</a>
     </div>
   </div>
 </div>
 
+<script id="sp-arcade-dock-js">
+(function () {
+  var dock = document.getElementById('sp-arcade-dock');
+  var fab = document.getElementById('sp-arcade-fab');
+  var drawer = document.getElementById('sp-arcade-drawer');
+  var fsBtn = document.getElementById('sp-sw-fs');
+  if (!dock || !fab || !drawer) return;
+
+  function setOpen(next) {
+    drawer.classList.toggle('open', next);
+    fab.setAttribute('aria-expanded', next ? 'true' : 'false');
+  }
+
+  fab.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!drawer.classList.contains('open'));
+  });
+
+  dock.querySelectorAll('[data-sp-close="1"]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (el.tagName === 'A') e.preventDefault();
+      setOpen(false);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (drawer.classList.contains('open') && !dock.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) {
+      setOpen(false);
+      fab.focus();
+    }
+  });
+
+  if (fsBtn) {
+    function syncFs() {
+      var active = !!document.fullscreenElement;
+      fsBtn.textContent = active ? '✕ Keluar' : '⛶ Penuh';
+      fsBtn.setAttribute('aria-label', active ? 'Keluar Mode Layar Penuh' : 'Mode Layar Penuh');
+    }
+    fsBtn.addEventListener('click', function () {
+      try {
+        if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+          document.documentElement.requestFullscreen();
+        } else if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen();
+        }
+      } catch (_) {}
+    });
+    document.addEventListener('fullscreenchange', syncFs);
+    syncFs();
+  }
+})();
+</script>
 </body>
 </html>
